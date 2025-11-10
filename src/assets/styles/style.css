@@ -41,3 +41,36 @@
 body {
   background: var(--neutral-900);
 }
+
+.app_layout {
+  width: 100%;
+  min-height: 100vh;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.app_header {
+  width: 100%;
+  height: 10rem;
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.app_filter_container {
+  width: 7rem;
+  padding: 0.5rem;
+  border-radius: 0.7rem;
+  background: var(--neutral-700);
+  display: flex;
+}
+
+.select_filter {
+  width: 80%;
+  background: transparent;
+  border: none;
+  color: var(--neutral-100);
+  font-weight: var(--font-weight-700);
+}
