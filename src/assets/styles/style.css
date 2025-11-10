@@ -74,3 +74,93 @@ body {
   color: var(--neutral-100);
   font-weight: var(--font-weight-700);
 }
+
+.app_content {
+  width: 100%;
+  height: 100%;
+  border: 1px solid transparent;
+  padding: 1.5rem;
+}
+
+.search_section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: fit-content;
+  border: 1px solid transparent;
+  padding: 1.5rem;
+  gap: 3rem;
+}
+
+.search_section h1 {
+  color: var(--neutral-100);
+  font-size: 3rem;
+  font-family: "DM Sans" !important;
+}
+
+.search_box {
+  min-width: 40%;
+  max-width: 70%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: fit-content;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.2rem;
+}
+
+.search_input_container {
+  width: 100%;
+  padding: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 0.12rem solid transparent;
+  background: var(--neutral-700);
+}
+
+.search_input_container .search_input {
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--neutral-200);
+  padding-left: 0.3rem;
+  width: 100%;
+}
+
+.search_input_container:has(.search_input:focus) {
+  border: 0.12rem solid var(--neutral-100);
+}
+
+.search_input_container .search_input::placeholder {
+  color: var(--neutral-100);
+}
+
+.search_input_label {
+  display: none;
+}
+
+.submit__search_btn_container {
+  padding: 0.5rem;
+}
+
+.submit_search_btn {
+  padding: 0.8rem;
+  border-radius: 0.7rem;
+  border: none;
+  background: var(--blue-500);
+  color: var(--neutral-100);
+  cursor: pointer;
+  font-weight: var(--font-weight-700);
+  height: 3rem;
+  width: 6rem;
+  transition: background 0.2s ease-out;
+}
+
+.submit_search_btn:hover {
+  background: var(--blue-700);
+}
